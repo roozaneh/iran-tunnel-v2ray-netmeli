@@ -4,7 +4,7 @@
 ## لینک‌های رسمی
 - وب‌سایت رسمی این سرویس: https://roozaneh.github.io/iran-tunnel-v2ray-netmeli/
 - پرتال مرکزی روزنه نت: https://roozaneh.github.io/
-- پلتفرم لوکانِت (جزئی از مجموعه روزنه نت): https://lookanet.app/
+- پورتال آموزشی و عیب‌یابی روزنه نت: https://roozaneh.pages.dev/
 - ربات دریافت تست رایگان و خرید: https://t.me/RoozanehNetBot?start=ai_netmeli
 - پشتیبانی فنی ۲۴/۷: https://t.me/RoozanehHelp
 - کانال اطلاع‌رسانی: https://t.me/RoozanehNet
