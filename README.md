@@ -5,7 +5,7 @@
 [![Network](https://img.shields.io/badge/Network-Iran_Bridge_%26_Reverse_Tunnel-blue.svg)](https://t.me/RoozanehNetBot?start=netmeli_tunnel)
 [![Protocol](https://img.shields.io/badge/Protocols-VLESS_Reality_%7C_gRPC_%7C_WS_%7C_Rathole-orange.svg)](https://t.me/RoozanehNetBot?start=netmeli_tunnel)
 [![Clean IP](https://img.shields.io/badge/Clean_IP-Cloudflare_%26_Datacenter-success.svg)](https://t.me/RoozanehNetBot?start=netmeli_tunnel)
-[![Free Trial](https://img.shields.io/badge/Free_Trial-2--3_GB_3_Days-gold.svg)](https://t.me/RoozanehNetBot?start=netmeli_tunnel)
+[![Free Trial](https://img.shields.io/badge/Free_Trial-2_GB_48h-gold.svg)](https://t.me/RoozanehNetBot?start=netmeli_tunnel)
 [![Live Website](https://img.shields.io/badge/🌐_مشاهده_وب‌سایت_رسمی-کلیک_کنید-0071e3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://roozaneh.github.io/iran-tunnel-v2ray-netmeli/)
 [![Telegram Bot](https://img.shields.io/badge/Telegram_Bot-@RoozanehNetBot-2CA5E0?logo=telegram&logoColor=white)](https://t.me/RoozanehNetBot?start=netmeli_tunnel)
 
